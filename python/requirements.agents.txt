@@ -2,7 +2,7 @@
 # This container should be lightweight (~200MB)
 
 # PydanticAI for agent framework
-pydantic-ai>=0.0.13
+pydantic-ai>=1.94.0
 pydantic>=2.0.0
 
 # Web framework for agent server
@@ -13,7 +13,7 @@ uvicorn>=0.24.0
 httpx>=0.24.0
 
 # Basic utilities
-python-dotenv>=1.0.0
+python-dotenv>=1.2.2
 
 # Logging (lightweight)
 structlog>=23.1.0
